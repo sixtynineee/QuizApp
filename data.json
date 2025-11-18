@@ -1,0 +1,34 @@
+{
+  "courses": [
+    {
+      "id": "c_pengantar",
+      "name": "Pengantar Teknologi Informasi",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Apa kepanjangan dari CPU?",
+          "choices": {
+            "A": "Central Processing Unit",
+            "B": "Control Process Unit",
+            "C": "Central Procedural Unit",
+            "D": "Computer Power Unit"
+          },
+          "answer": "A",
+          "explain": "CPU adalah unit pemrosesan utama di komputer."
+        },
+        {
+          "id": "q2",
+          "text": "Model OSI memiliki berapa lapisan?",
+          "choices": {
+            "A": "5",
+            "B": "6",
+            "C": "7",
+            "D": "8"
+          },
+          "answer": "C",
+          "explain": "Model OSI terdiri dari 7 lapisan."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz App — Daftar Mata Kuliah</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1>Quiz App</h1>
+      <div class="top-actions">
+        <button id="themeToggle" class="btn circle">☾</button>
+        <a class="btn" href="admin.html">Admin</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Daftar Mata Kuliah</h2>
+        <div id="coursesList" class="list"></div>
+        <div class="form-row">
+          <input id="newCourseName" placeholder="Nama mata kuliah baru..." />
+          <button id="addCourseBtn" class="btn">Tambah</button>
+        </div>
+      </section>
+
+      <section class="card help">
+        <h3>Cara pakai</h3>
+        <ol>
+          <li>Pilih mata kuliah untuk mulai mengerjakan kuis.</li>
+          <li>Semua soal ditampilkan sekaligus — pilih jawaban dengan klik blok jawaban.</li>
+          <li>Selesai → lihat hasil + penjelasan.</li>
+          <li>Admin → CRUD mata kuliah & soal (offline via LocalStorage).</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <small>Quiz App — Tema: WhatsApp Dark-ish • Offline-ready</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      UI.renderCoursesList();
+      UI.initIndex();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin — Kelola Mata Kuliah & Soal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app admin-app">
+    <header class="topbar">
+      <h1>Admin Panel</h1>
+      <div class="top-actions">
+        <button id="themeToggleAdmin" class="btn circle">☾</button>
+        <a class="btn" href="index.html">Public</a>
+      </div>
+    </header>
+
+    <main class="container admin-container">
+      <aside class="card panel left-panel">
+        <h3>Mata Kuliah</h3>
+        <div id="adminCoursesList" class="list scrollable"></div>
+
+        <div class="form-row">
+          <input id="adminNewCourseName" placeholder="Nama mata kuliah..." />
+          <button id="adminAddCourse" class="btn">Tambah</button>
+        </div>
+      </aside>
+
+      <section class="card panel right-panel">
+        <h3 id="panelTitle">Soal untuk: <span id="currentCourseName">—</span></h3>
+
+        <div id="questionsList" class="scrollable list"></div>
+
+        <h4>Tambah Soal</h4>
+        <form id="addQuestionForm" class="stack">
+          <textarea id="q_text" placeholder="Pertanyaan..." required></textarea>
+          <input id="q_a" placeholder="Pilihan A" required/>
+          <input id="q_b" placeholder="Pilihan B" required/>
+          <input id="q_c" placeholder="Pilihan C" required/>
+          <input id="q_d" placeholder="Pilihan D" required/>
+          <select id="q_answer">
+            <option value="A">Jawaban benar: A</option>
+            <option value="B">Jawaban benar: B</option>
+            <option value="C">Jawaban benar: C</option>
+            <option value="D">Jawaban benar: D</option>
+          </select>
+          <input id="q_explain" placeholder="Penjelasan jawaban" />
+          <div class="actions-row">
+            <button type="submit" class="btn primary">Tambah Soal</button>
+            <a id="openEditPage" class="btn" style="display:none" href="#">Edit Soal</a>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <small>Admin Panel — Scrollable layout agar tombol tidak terpotong.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      UI.initAdminPage();
+    });
+  </script>
+</body>
+</html>
